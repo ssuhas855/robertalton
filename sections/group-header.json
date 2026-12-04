@@ -17,7 +17,7 @@
         "text_discount": {
           "type": "text",
           "settings": {
-            "text": "<p>Complimentary Tie Bar on Orders $150+ | While Supplies Last | Complimentary U.S. Shipping</p>",
+            "text": "<p>15% Off Sitewide | Complimentary Tie Bar on Orders $150+ | Complimentary U.S. Shipping</p>",
             "target_url_enabled": false,
             "target_url": "",
             "target_referrer_enabled": false,
