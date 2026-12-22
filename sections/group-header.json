@@ -17,7 +17,7 @@
         "text_discount": {
           "type": "text",
           "settings": {
-            "text": "<p>15% Off Sitewide Through Dec 31 | Shipping Resumes Jan 5 | Complimentary U.S. Shipping</p>",
+            "text": "<p>15% Off Sitewide Through Dec 31 | Complimentary U.S. Shipping</p>",
             "target_url_enabled": false,
             "target_url": "",
             "target_referrer_enabled": false,
